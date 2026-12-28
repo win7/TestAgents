@@ -1,17 +1,3 @@
-pip install open-webui
-open-webui serve
-
-ollama run qwen3:8b "Explica qué es un agente de IA en dos líneas"
-
-
-# Commands
-
-# Run servr: $ ollama serve
-# Donwload model: $ ollama pull qwen3:8b
-# Test server ollama: $ curl http://localhost:11434
-
-
-
 Install Ollama (https://github.com/ollama/ollama)
 $ curl -fsSL https://ollama.com/install.sh | sh
 
@@ -25,3 +11,6 @@ $ ollama ps
 $ ollama stop <model>
 $ ollama rm <model>
 $ curl http://localhost:11434
+
+$ pip install open-webui
+$ open-webui serve
