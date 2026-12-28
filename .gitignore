@@ -1,0 +1,8 @@
+.webui_secret_key
+.env
+.gradio
+.gitattributes
+
+__pycache__/
+*.py[cod]
+*$py.class
